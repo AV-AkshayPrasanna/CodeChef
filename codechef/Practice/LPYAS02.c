@@ -3,6 +3,6 @@
 // Language: Coding, Chef!
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/python/LPPYAS01/problems/LPYAS02
-// Solved on: 2026-11-30T16:40:21.445Z
+// Solved on: 2026-12-02T06:43:36.546Z
 
 // source not captured automatically - copy it from the editor and use Manual Push
