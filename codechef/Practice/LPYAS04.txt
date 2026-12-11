@@ -3,6 +3,6 @@
 // Language: unknown
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/python/LPPYAS01/problems/LPYAS04
-// Solved on: 2026-12-10T08:41:54.126Z
+// Solved on: 2026-12-11T09:25:17.709Z
 
 // source not captured automatically - copy it from the editor and use Manual Push
